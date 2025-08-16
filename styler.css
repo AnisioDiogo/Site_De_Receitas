@@ -1,0 +1,180 @@
+#fundo-site {
+    background-image: url('https://i.pinimg.com/564x/c0/7f/f0/c07ff0d37a55d03a8f5b5cec79e738ec.jpg');
+    background-size: cover;
+    opacity: 0.8;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;  
+}
+
+body {
+     font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho e Menu */
+header {
+    background-color: rgb(168, 168, 94);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+    
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+    
+
+    section button {
+         /* Espaçamento interno do botão */
+        border: none; /* Remove a borda padrão */
+        border-radius:20px; /* Borda arredondada */
+        background-color: #30475E; /* Cor de fundo do botão */
+        color: #F5F7F8; /* Cor do texto do botão */
+        
+
+
+    }
+
+/* Barra de Busca */
+.busca {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #fff;
+}
+
+#campo-pesquisa {
+    display: flex; /* Usa Flexbox para layout */
+    flex-direction: column; /* Alinha os itens na vertical */
+    align-items: center; /* Centraliza os itens horizontalmente */
+    margin-bottom: 15px;
+    margin-top: 10px; 
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Seçãos de Receitas */
+.duoreceita{
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    padding: 20px;
+
+}
+
+.receitas {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    padding: 20px;
+}
+
+.receita {
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 45%;
+}
+
+
+.receita2 {
+    
+    width: 45%;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px #0000001a;
+}
+
+.receita2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.receita2 p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+
+
+.receita img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.receita h2 {
+    font-size: 25px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.receita p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.btn-clicavel {
+    padding: 10px 20px;
+    background-color: rgb(168, 168, 94);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btn-clicavel:hover {
+    background-color: rgb(168, 168, 94);
+}
+
+
+
+.vermais{
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 2px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: 0 auto;
+    font-size: 15px;
+}
